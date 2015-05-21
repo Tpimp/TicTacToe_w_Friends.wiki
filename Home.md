@@ -1,0 +1,6 @@
+Welcome to the TicTacToe_w_Friends wiki!
+<a href="http://s1104.photobucket.com/user/Tpimp420/media/TicTacToe.png.html" target="_blank"><img src="http://i1104.photobucket.com/albums/h339/Tpimp420/TicTacToe.png" border="0" alt="Tic Tac Toe with Friends (2015) photo TicTacToe.png"/></a>
+Tic Tac Toe with friends is a port of an original game built while I was attending Lane Community College in 2008. The previous version used SDL as the graphical backend and very little of the logic was salvaged. However, the new version retained some of its spirit by using the original game pieces.
+
+<a href="http://s1104.photobucket.com/user/Tpimp420/media/sdl%20tictactoe.png.html" target="_blank"><img src="http://i1104.photobucket.com/albums/h339/Tpimp420/sdl%20tictactoe.png" border="0" alt="SDL Tic Tac Toe (2008) photo sdl tictactoe.png"/></a>
+The new version (built on Qt5) was generated as a midterm project for Advanced Unix (Spring 2015). The underlying structure utilizes the Linux socket API (socket,bind,listen,connect,poll,shutdown,etc...). Much of the user interface and code is "rough" and often not the best practices. This project was built over two weeks and does not attempt to demonstrate the best practices for every problem; only focusing around understanding the socket api and abstracting it for Qt signals slots.
